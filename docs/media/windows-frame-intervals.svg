@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="428" viewBox="0 0 820 428" role="img" aria-labelledby="title description">
+  <title id="title">Windows Flutter versus Rust/Vello — recorded frame-interval p99</title>
+  <desc id="description">Flutter then Vello in milliseconds. GTX geometry 17.087 and 18.407. GTX cached content 17.958 and 18.139. Intel UHD geometry 16.676 and 17.960. UHD cached content 16.676 and 17.776.</desc>
+  <rect x="1" y="1" width="818" height="426" rx="16" fill="#141417" stroke="#303034"/>
+    <text x="30" y="40" fill="#e9e9ee" font-family="Inter, Segoe UI, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0">Windows · Flutter and Rust/Vello at 60 Hz</text>
+    <text x="30" y="68" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0">Recorded frame interval p99 · median of 10 processes per variant · milliseconds</text>
+    <circle cx="38" cy="100" r="5" fill="#64b3ff"/><path d="M153 94l6 6-6 6-6-6z" fill="#a9e3ce"/>
+    <text x="52" y="105" fill="#64b3ff" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="start" letter-spacing="0">Flutter</text>
+    <text x="168" y="105" fill="#a9e3ce" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="start" letter-spacing="0">Rust/Vello</text>
+    <path d="M222 122V337" stroke="#34343c"/>
+    <text x="222" y="363" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">16.0</text>
+    <path d="M319.5 122V337" stroke="#34343c"/>
+    <text x="319.5" y="363" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">16.5</text>
+    <path d="M417 122V337" stroke="#34343c"/>
+    <text x="417" y="363" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">17.0</text>
+    <path d="M514.5 122V337" stroke="#34343c"/>
+    <text x="514.5" y="363" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">17.5</text>
+    <path d="M612 122V337" stroke="#34343c"/>
+    <text x="612" y="363" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">18.0</text>
+    <path d="M709.5 122V337" stroke="#34343c"/>
+    <text x="709.5" y="363" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">18.5</text>
+    <text x="30" y="144" fill="#e9e9ee" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="650" text-anchor="start" letter-spacing="0">GTX 1650</text>
+    <text x="30" y="163" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0">Geometry</text>
+    <circle cx="433.96" cy="143" r="6" fill="#64b3ff"/>
+    <path d="M691.37 156l6 6-6 6-6-6z" fill="#a9e3ce"/>
+    <text x="443.9649999999999" y="148" fill="#64b3ff" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="650" text-anchor="start" letter-spacing="0">17.087</text>
+    <text x="701.365" y="167" fill="#a9e3ce" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="650" text-anchor="start" letter-spacing="0">18.407</text>
+    <text x="30" y="199" fill="#e9e9ee" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="650" text-anchor="start" letter-spacing="0">GTX 1650</text>
+    <text x="30" y="218" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0">Cached text + images</text>
+    <circle cx="603.81" cy="198" r="6" fill="#64b3ff"/>
+    <path d="M639.10 211l6 6-6 6-6-6z" fill="#a9e3ce"/>
+    <text x="613.8099999999997" y="203" fill="#64b3ff" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="650" text-anchor="start" letter-spacing="0">17.958</text>
+    <text x="649.1049999999998" y="222" fill="#a9e3ce" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="650" text-anchor="start" letter-spacing="0">18.139</text>
+    <text x="30" y="254" fill="#e9e9ee" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="650" text-anchor="start" letter-spacing="0">Intel UHD</text>
+    <text x="30" y="273" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0">Geometry</text>
+    <circle cx="353.82" cy="253" r="6" fill="#64b3ff"/>
+    <path d="M604.20 266l6 6-6 6-6-6z" fill="#a9e3ce"/>
+    <text x="363.8199999999997" y="258" fill="#64b3ff" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="650" text-anchor="start" letter-spacing="0">16.676</text>
+    <text x="614.2000000000002" y="277" fill="#a9e3ce" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="650" text-anchor="start" letter-spacing="0">17.960</text>
+    <text x="30" y="309" fill="#e9e9ee" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="650" text-anchor="start" letter-spacing="0">Intel UHD</text>
+    <text x="30" y="328" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0">Cached text + images</text>
+    <circle cx="353.82" cy="308" r="6" fill="#64b3ff"/>
+    <path d="M568.32 321l6 6-6 6-6-6z" fill="#a9e3ce"/>
+    <text x="363.8199999999997" y="313" fill="#64b3ff" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="650" text-anchor="start" letter-spacing="0">16.676</text>
+    <text x="578.3199999999999" y="332" fill="#a9e3ce" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="650" text-anchor="start" letter-spacing="0">17.776</text>
+    <text x="30" y="402" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0">Axis begins at 16 ms. Rare long intervals are reported separately in the campaign notes.</text>
+</svg>

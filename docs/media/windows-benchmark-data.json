@@ -1,0 +1,145 @@
+{
+  "description": "Per-process summaries from the September 2026 prototype campaign. Rows follow run order. Values are in milliseconds. Plotted percentiles are medians across the ten processes, and the reported campaign maximum uses the largest per-process value.",
+  "columns": [
+    "frame_interval_p99_ms",
+    "frame_interval_max_ms"
+  ],
+  "campaigns": [
+    {
+      "gpu": "GeForce GTX 1650",
+      "variant": "geometry_only",
+      "engine": "Flutter",
+      "processes": [
+        [17.768, 17.809],
+        [17.588, 17.654],
+        [17.438, 17.497],
+        [17.299, 17.334],
+        [17.148, 17.183],
+        [16.982, 17.035],
+        [16.831, 16.881],
+        [16.723, 16.746],
+        [16.88, 16.898],
+        [17.027, 17.056]
+      ]
+    },
+    {
+      "gpu": "GeForce GTX 1650",
+      "variant": "geometry_only",
+      "engine": "Rust/Vello",
+      "processes": [
+        [18.253, 19.63],
+        [18.643, 20.797],
+        [18.479, 20.671],
+        [18.751, 19.953],
+        [18.102, 20.277],
+        [18.873, 20.592],
+        [18.032, 20.178],
+        [18.387, 21.348],
+        [18.24, 20.182],
+        [18.426, 19.59]
+      ]
+    },
+    {
+      "gpu": "GeForce GTX 1650",
+      "variant": "cached_text_no_effects",
+      "engine": "Flutter",
+      "processes": [
+        [17.256, 17.293],
+        [17.406, 17.444],
+        [17.559, 17.598],
+        [17.718, 17.75],
+        [17.888, 17.916],
+        [18.028, 18.067],
+        [18.189, 18.209],
+        [18.325, 18.375],
+        [18.498, 18.533],
+        [18.577, 18.682]
+      ]
+    },
+    {
+      "gpu": "GeForce GTX 1650",
+      "variant": "cached_text_no_effects",
+      "engine": "Rust/Vello",
+      "processes": [
+        [18.13, 20.844],
+        [17.959, 19.927],
+        [18.147, 19.92],
+        [18.071, 20.131],
+        [17.443, 20.224],
+        [18.695, 19.954],
+        [18.734, 21.007],
+        [18.913, 21.015],
+        [18.054, 20.041],
+        [18.524, 20.602]
+      ]
+    },
+    {
+      "gpu": "Intel UHD Graphics",
+      "variant": "geometry_only",
+      "engine": "Flutter",
+      "processes": [
+        [16.676, 16.676],
+        [16.676, 16.676],
+        [16.676, 27.666],
+        [16.676, 16.676],
+        [16.675, 16.676],
+        [16.676, 16.676],
+        [16.676, 16.676],
+        [16.676, 16.676],
+        [16.676, 16.676],
+        [16.676, 16.676]
+      ]
+    },
+    {
+      "gpu": "Intel UHD Graphics",
+      "variant": "geometry_only",
+      "engine": "Rust/Vello",
+      "processes": [
+        [17.758, 19.711],
+        [18.023, 36.697],
+        [17.839, 19.833],
+        [18.131, 34.91],
+        [17.898, 30.848],
+        [18.164, 62.127],
+        [18.396, 28.901],
+        [18.493, 47.254],
+        [17.803, 18.299],
+        [17.868, 18.676]
+      ]
+    },
+    {
+      "gpu": "Intel UHD Graphics",
+      "variant": "cached_text_no_effects",
+      "engine": "Flutter",
+      "processes": [
+        [16.676, 23.603],
+        [16.675, 16.676],
+        [16.676, 23.887],
+        [16.676, 16.676],
+        [16.676, 25.781],
+        [16.676, 16.676],
+        [16.676, 16.676],
+        [16.676, 16.676],
+        [16.675, 16.676],
+        [16.676, 24.998]
+      ]
+    },
+    {
+      "gpu": "Intel UHD Graphics",
+      "variant": "cached_text_no_effects",
+      "engine": "Rust/Vello",
+      "processes": [
+        [17.671, 20.273],
+        [17.776, 18.697],
+        [17.776, 35.307],
+        [17.819, 30.474],
+        [17.701, 18.275],
+        [17.801, 19.249],
+        [17.829, 18.271],
+        [17.747, 27.095],
+        [17.628, 19.547],
+        [18.017, 42.905]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292" role="img" aria-labelledby="title description">
+  <title id="title">Vectory — vector-first editor</title>
+  <desc id="description">Vectory. A vector-first editor for Android and Windows. A contour is shown with its selection box and handles.</desc>
+  <rect x="1" y="1" width="1198" height="290" rx="16" fill="#141417" stroke="#303034"/>
+  <defs>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#28282d"/></pattern>
+    <linearGradient id="line" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#2988e5"/><stop offset="1" stop-color="#a9e3ce"/></linearGradient>
+  </defs>
+  <rect x="698" y="22" width="480" height="248" rx="10" fill="url(#grid)" stroke="#303034"/>
+    <text x="46" y="66" fill="#64b3ff" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="650" text-anchor="start" letter-spacing="4">ANDROID / WINDOWS</text>
+    <text x="40" y="161" fill="#e9e9ee" font-family="Inter, Segoe UI, sans-serif" font-size="104" font-weight="720" text-anchor="start" letter-spacing="-5">Vectory</text>
+    <text x="47" y="218" fill="#c4c4ce" font-family="Inter, Segoe UI, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0">A vector-first editor for everyday design.</text>
+  <g fill="none" transform="rotate(-18 938 146)">
+    <ellipse cx="938" cy="146" rx="163" ry="74" stroke="#2988e5" stroke-width="2.5"/>
+    <ellipse cx="938" cy="146" rx="138" ry="62" stroke="#4aa5f7" stroke-width="2.5"/>
+    <ellipse cx="938" cy="146" rx="113" ry="50" stroke="#64b3ff" stroke-width="2.5"/>
+    <ellipse cx="938" cy="146" rx="88" ry="38" stroke="#80cce8" stroke-width="2.5"/>
+    <ellipse cx="938" cy="146" rx="63" ry="26" stroke="#a9e3ce" stroke-width="2.5"/>
+    <rect x="775" y="72" width="326" height="148" stroke="url(#line)" stroke-dasharray="4 5"/>
+    <path d="M938 72V53" stroke="#64b3ff"/>
+    <circle cx="938" cy="50" r="4" fill="#141417" stroke="#64b3ff"/>
+    <g fill="#e9e9ee" stroke="#2988e5">
+      <rect x="771" y="68" width="8" height="8" rx="1"/><rect x="1097" y="68" width="8" height="8" rx="1"/>
+      <rect x="771" y="216" width="8" height="8" rx="1"/><rect x="1097" y="216" width="8" height="8" rx="1"/>
+    </g>
+    <circle cx="938" cy="146" r="8" fill="#e4f49e"/>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+{
+  "description": "Per-process summaries from the September 2026 prototype campaign. Rows follow run order. Values are in milliseconds. Plotted percentiles are medians across the ten processes, and the reported campaign maximum uses the largest per-process value.",
+  "columns": [
+    "pipeline_p95_ms",
+    "pipeline_p99_ms",
+    "frame_interval_max_ms"
+  ],
+  "campaigns": [
+    {
+      "device": "Realme 5 Pro",
+      "refresh_hz": 60,
+      "processes": [
+        [13.136, 13.975, 16.785],
+        [13.836, 15.116, 16.951],
+        [13.467, 15.018, 16.757],
+        [13.376, 14.748, 16.737],
+        [13.233, 14.553, 16.745],
+        [13.772, 15.161, 16.734],
+        [13.442, 14.998, 16.742],
+        [13.512, 14.748, 16.746],
+        [13.58, 14.999, 16.746],
+        [13.458, 14.93, 16.744]
+      ]
+    },
+    {
+      "device": "POCO X6 Pro",
+      "refresh_hz": 120,
+      "processes": [
+        [5.926, 6.878, 24.866],
+        [5.826, 6.738, 16.581],
+        [5.907, 6.788, 8.412],
+        [5.791, 6.424, 16.602],
+        [5.813, 6.588, 16.597],
+        [5.899, 6.737, 16.604],
+        [5.799, 6.574, 16.64],
+        [5.862, 6.587, 16.606],
+        [5.849, 6.69, 16.624],
+        [5.9, 7.092, 24.891]
+      ]
+    }
+  ]
+}

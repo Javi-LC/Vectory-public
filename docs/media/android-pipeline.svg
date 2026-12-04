@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="388" viewBox="0 0 820 388" role="img" aria-labelledby="title description">
+  <title id="title">Android scripted editor interaction — internal pipeline</title>
+  <desc id="description">Realme 5 Pro at 60 Hz: pipeline p95 13.463 ms, p99 14.964 ms, longest recorded interval 16.951 ms. POCO X6 Pro at 120 Hz: p95 5.856 ms, p99 6.714 ms, longest recorded interval 24.891 ms.</desc>
+  <rect x="1" y="1" width="818" height="386" rx="16" fill="#141417" stroke="#303034"/>
+    <text x="30" y="40" fill="#e9e9ee" font-family="Inter, Segoe UI, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0">Android · scripted editor interaction</text>
+    <text x="30" y="68" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0">Build or raster, whichever takes longer · milliseconds</text>
+    <rect x="32" y="89" width="17" height="8" rx="3" fill="#64b3ff"/><rect x="111" y="89" width="17" height="8" rx="3" fill="#a9e3ce"/><path d="M199 87v12" stroke="#fff" stroke-dasharray="3 2"/>
+    <text x="56" y="99" fill="#64b3ff" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="650" text-anchor="start" letter-spacing="0">p95</text>
+    <text x="135" y="99" fill="#a9e3ce" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="650" text-anchor="start" letter-spacing="0">p99</text>
+    <text x="211" y="99" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0">Nominal refresh interval</text>
+    <path d="M209 123V300" stroke="#34343c"/>
+    <text x="209" y="325" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+    <path d="M299 123V300" stroke="#34343c"/>
+    <text x="299" y="325" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">3</text>
+    <path d="M389 123V300" stroke="#34343c"/>
+    <text x="389" y="325" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">6</text>
+    <path d="M479 123V300" stroke="#34343c"/>
+    <text x="479" y="325" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">9</text>
+    <path d="M569 123V300" stroke="#34343c"/>
+    <text x="569" y="325" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">12</text>
+    <path d="M659 123V300" stroke="#34343c"/>
+    <text x="659" y="325" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">15</text>
+    <path d="M749 123V300" stroke="#34343c"/>
+    <text x="749" y="325" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">18</text>
+    <text x="30" y="153" fill="#e9e9ee" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="650" text-anchor="start" letter-spacing="0">Realme 5 Pro · 60 Hz</text>
+    <text x="30" y="173" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0">Impeller OpenGLES</text>
+    <path d="M709.1 127v65" stroke="#e9e9ee" stroke-dasharray="4 3"/>
+    <rect x="209" y="139" width="403.89" height="14" rx="4" fill="#64b3ff"/>
+    <rect x="209" y="160" width="448.9200000000001" height="14" rx="4" fill="#a9e3ce"/>
+    <text x="620.89" y="151" fill="#64b3ff" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="650" text-anchor="start" letter-spacing="0">13.463</text>
+    <text x="665.9200000000001" y="172" fill="#a9e3ce" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="650" text-anchor="start" letter-spacing="0">14.964</text>
+    <text x="30" y="198" fill="#c5c5ce" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0">Longest recorded frame interval · 16.951 ms</text>
+    <text x="30" y="243" fill="#e9e9ee" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="650" text-anchor="start" letter-spacing="0">POCO X6 Pro · 120 Hz</text>
+    <text x="30" y="263" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0">Impeller Vulkan</text>
+    <path d="M458.9 217v65" stroke="#e9e9ee" stroke-dasharray="4 3"/>
+    <rect x="209" y="229" width="175.68" height="14" rx="4" fill="#64b3ff"/>
+    <rect x="209" y="250" width="201.42000000000002" height="14" rx="4" fill="#a9e3ce"/>
+    <text x="392.68" y="241" fill="#64b3ff" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="650" text-anchor="start" letter-spacing="0">5.856</text>
+    <text x="418.42" y="262" fill="#a9e3ce" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="650" text-anchor="start" letter-spacing="0">6.714</text>
+    <text x="30" y="288" fill="#c5c5ce" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0">Longest recorded frame interval · 24.891 ms</text>
+    <text x="30" y="363" fill="#a6a6b0" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0">200-object fixture with effects · 10 release processes per phone</text>
+</svg>

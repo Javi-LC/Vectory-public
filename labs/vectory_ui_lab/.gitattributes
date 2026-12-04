@@ -1,0 +1,2 @@
+# Snapshot migration: keep original bytes independent of Windows autocrlf.
+* -text

@@ -1,0 +1,39 @@
+name: vectory
+description: Vectory vector-first editor for Android and Windows.
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.13.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  path_provider: ^2.1.6
+  flutter_svg: ^2.3.0
+  glyph_path: 2.0.1
+  clipper2: 0.0.3
+  file_selector: 1.1.0
+  desktop_drop: 0.8.0
+  pasteboard: 0.6.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  shaders:
+    - shaders/liquid_glass.frag
+  assets:
+    - assets/icons/
+    - assets/fonts/InterTextBold.ttf
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/InterVariable.ttf
+    - family: VectoryText
+      fonts:
+        - asset: assets/fonts/InterTextBold.ttf
+          weight: 700
